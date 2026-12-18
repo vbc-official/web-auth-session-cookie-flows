@@ -1,0 +1,17 @@
+{
+  "name": "web-auth-session-cookie-flows",
+  "displayName": "Secure Frontend Auth Flows with HttpOnly Cookies, OAuth2, and PKCE (Luồng Xác thực Frontend Bảo mật với HttpOnly Cookies, OAuth2 và PKCE)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-auth-session-cookie-flows",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Secure Frontend Auth Flows with HttpOnly Cookies, OAuth2, and PKCE | Luồng Xác thực Frontend Bảo mật với HttpOnly Cookies, OAuth2 và PKCE - Thiết kế luồng xác thực trình duyệt an toàn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-auth-session-cookie-flows (Luồng Xác thực Frontend Bảo mật với HttpOnly Cookies, OAuth2 và PKCE) to my current task",
+    "Validate inputs and checklist for web-auth-session-cookie-flows"
+  ]
+}
